@@ -10,6 +10,7 @@ class smileObjectRelationListDatatypeInfo
     {
         return array( 'Name' => 'smile  object relation list collector datatype',
                       'Version' => '0.1',
+                      'Official status' => 'Approved',
                       'Copyright' => 'Smile',
                       'License'   => '',
                      );

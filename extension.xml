@@ -3,6 +3,7 @@
     <metadata>
         <name>smile object relation list collector datatype</name>
         <version>0.1</version>
+        <status>approved</status>
         <copyright>smile</copyright>
     </metadata>
     <dependencies>
